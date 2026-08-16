@@ -1,0 +1,90 @@
+/* src/index.css */
+
+:root {
+  --color-bg: #faf7f2;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f4f1ea;
+  --color-border: #e5ddd0;
+  --color-border-hover: #d8ceba;
+
+  --color-text: #2e2a26;
+  --color-text-muted: #6b6459;
+  --color-text-faint: #8a8172;
+  --color-placeholder: #b5ac9c;
+
+  --color-accent: #6b3654;
+  --color-accent-hover: #5a2c45;
+  --color-accent-soft: #f3e6ee;
+  --color-accent-soft-text: #6b3654;
+
+  --color-danger: #c94f4f;
+  --color-danger-soft: #fbe9e9;
+  --color-danger-soft-hover: #f6d4d4;
+
+  --color-success: #2f9e4f;
+  --color-success-soft: #e3f5e8;
+
+  --color-warning: #c8871a;
+  --color-warning-soft: #fdf0da;
+
+  --color-easy-bg: #e3f5e8;
+  --color-easy-text: #2f9e4f;
+  --color-medium-bg: #fdf0da;
+  --color-medium-text: #c8871a;
+  --color-hard-bg: #fbe3e6;
+  --color-hard-text: #d64459;
+
+  --shadow-card: 0 2px 10px rgba(30, 20, 10, 0.06);
+  --shadow-card-hover: 0 8px 20px rgba(30, 20, 10, 0.1);
+  --shadow-modal: 0 20px 50px rgba(30, 20, 10, 0.25);
+}
+
+[data-theme='dark'] {
+  --color-bg: #1c1a18;
+  --color-surface: #262320;
+  --color-surface-alt: #302c28;
+  --color-border: #3d3833;
+  --color-border-hover: #4a443d;
+
+  --color-text: #f0ece3;
+  --color-text-muted: #b5ac9c;
+  --color-text-faint: #8a8172;
+  --color-placeholder: #6b6459;
+
+  --color-accent: #c98bb0;
+  --color-accent-hover: #d9a4c4;
+  --color-accent-soft: #3d2b36;
+  --color-accent-soft-text: #e0a9c8;
+
+  --color-danger: #e08080;
+  --color-danger-soft: #3d2828;
+  --color-danger-soft-hover: #4a2f2f;
+
+  --color-success: #5ec97f;
+  --color-success-soft: #223a2a;
+
+  --color-warning: #e0ac4f;
+  --color-warning-soft: #3d3220;
+
+  --color-easy-bg: #223a2a;
+  --color-easy-text: #5ec97f;
+  --color-medium-bg: #3d3220;
+  --color-medium-text: #e0ac4f;
+  --color-hard-bg: #3d2830;
+  --color-hard-text: #e08a9c;
+
+  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 8px 20px rgba(0, 0, 0, 0.4);
+  --shadow-modal: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}

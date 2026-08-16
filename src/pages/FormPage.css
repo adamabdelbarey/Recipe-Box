@@ -1,0 +1,21 @@
+/* src/pages/FormPage.css */
+
+.form-page {
+  padding: 2rem 2.5rem;
+}
+
+.form-page h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-text);
+  margin-bottom: 0.2rem;
+}
+
+.form-page-subtitle {
+  color: var(--color-text-faint);
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 576px) {
+  .form-page { padding: 1.25rem 1rem; }
+}
